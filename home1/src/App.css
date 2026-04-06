@@ -1,0 +1,21 @@
+.quote-card {
+  width: 400px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.quote-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.quote-card footer {
+  font-style: italic;
+  color: #666;
+  text-align: right;
+}
